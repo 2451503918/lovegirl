@@ -1,0 +1,22 @@
+{
+    "name": "likegirl/lgnewui",
+    "description": "LikeGirl - LGNewUi project. PHPUnit is included for unit-testing the procedural PHP core.",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.2"
+    },
+    "autoload": {
+        "files": [
+            "admin/Function.php"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}

@@ -10,6 +10,8 @@ Thumbs.db
 # 缓存
 .cache/
 node_modules/
+vendor/
+.phpunit.cache/
 
 # 日志
 *.log
