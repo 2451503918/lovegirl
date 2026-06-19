@@ -1,0 +1,1806 @@
+{
+  "gaps": {
+    "summary": {
+      "total_php_files": 37,
+      "files_needing_tests": [
+        {
+          "path": "admin/leavingPost.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "permission_auth",
+            "input_processing",
+            "business_logic"
+          ],
+          "risk_keywords": []
+        },
+        {
+          "path": "services/access-beacon.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "permission_auth",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/chat-data.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/info-service.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/interaction.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/map-api.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/message-list.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/message.php",
+          "risk_level": "high",
+          "priority_areas": [
+            "data_validation",
+            "permission_auth",
+            "input_processing",
+            "error_handling",
+            "business_logic"
+          ],
+          "risk_keywords": [
+            "xss",
+            "token",
+            "origin",
+            "csrf"
+          ]
+        },
+        {
+          "path": "services/moments.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/music-player-data.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "business_logic"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/photo-list.php",
+          "risk_level": "high",
+          "priority_areas": [
+            "data_validation",
+            "permission_auth",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "sql",
+            "password"
+          ]
+        },
+        {
+          "path": "services/random_album.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/random_article.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/random_quote.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "permission_auth",
+            "input_processing"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/timeline.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "permission_auth",
+            "input_processing",
+            "error_handling"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/visitor-stats.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing",
+            "error_handling",
+            "business_logic"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        },
+        {
+          "path": "services/weather.php",
+          "risk_level": "medium",
+          "priority_areas": [
+            "data_validation",
+            "input_processing"
+          ],
+          "risk_keywords": [
+            "origin"
+          ]
+        }
+      ],
+      "high_risk_files": [
+        "services/message.php",
+        "services/photo-list.php"
+      ],
+      "api_files_without_tests": [
+        "services/message.php",
+        "services/photo-list.php"
+      ]
+    },
+    "details": [
+      {
+        "path": "admin/CardadminPost.php",
+        "lines": 37,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25
+        ],
+        "error_paths": [
+          10
+        ]
+      },
+      {
+        "path": "admin/CopyadminPost.php",
+        "lines": 30,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "error_paths": [
+          10
+        ]
+      },
+      {
+        "path": "admin/ImgAddPost.php",
+        "lines": 33,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          9,
+          10,
+          14,
+          15,
+          16,
+          17,
+          21,
+          22
+        ],
+        "error_paths": [
+          11
+        ]
+      },
+      {
+        "path": "admin/ImgUpdaPost.php",
+        "lines": 32,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          7,
+          8,
+          12,
+          13,
+          14,
+          15,
+          16,
+          19,
+          20
+        ],
+        "error_paths": [
+          9
+        ]
+      },
+      {
+        "path": "admin/aboutPost.php",
+        "lines": 52,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          7,
+          8,
+          12,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43
+        ],
+        "error_paths": [
+          9,
+          14
+        ]
+      },
+      {
+        "path": "admin/adminPost.php",
+        "lines": 45,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          7,
+          8,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          22,
+          23,
+          33,
+          34
+        ],
+        "error_paths": [
+          9
+        ]
+      },
+      {
+        "path": "admin/ipAddPost.php",
+        "lines": 35,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          8,
+          9,
+          13,
+          14,
+          15,
+          19,
+          23,
+          24
+        ],
+        "error_paths": [
+          10,
+          17
+        ]
+      },
+      {
+        "path": "admin/leavPPost.php",
+        "lines": 35,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          9,
+          10,
+          14,
+          15,
+          20,
+          21,
+          23,
+          24
+        ],
+        "error_paths": [
+          11,
+          18
+        ]
+      },
+      {
+        "path": "admin/leavingPost.php",
+        "lines": 87,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          6,
+          7,
+          11,
+          12,
+          13,
+          31,
+          37,
+          47,
+          49,
+          76
+        ],
+        "error_paths": [
+          8,
+          57,
+          61,
+          65
+        ]
+      },
+      {
+        "path": "admin/listaddPost.php",
+        "lines": 33,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          7,
+          8,
+          12,
+          17,
+          18,
+          19,
+          28,
+          29
+        ],
+        "error_paths": [
+          9,
+          14,
+          23
+        ]
+      },
+      {
+        "path": "admin/littleAddPost.php",
+        "lines": 31,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          7,
+          8,
+          12,
+          17,
+          18,
+          19,
+          26,
+          27
+        ],
+        "error_paths": [
+          9,
+          14,
+          23
+        ]
+      },
+      {
+        "path": "admin/locationPost.php",
+        "lines": 29,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          7,
+          8,
+          12,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25
+        ],
+        "error_paths": [
+          9,
+          14
+        ]
+      },
+      {
+        "path": "admin/loginPost.php",
+        "lines": 53,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing"
+        ],
+        "risk_keywords": [
+          "sql"
+        ],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          3,
+          4,
+          10,
+          11,
+          13,
+          14,
+          18,
+          21,
+          24,
+          25,
+          28,
+          32,
+          33,
+          35,
+          36,
+          39,
+          40,
+          41,
+          42,
+          47,
+          48
+        ],
+        "error_paths": [
+          15,
+          51
+        ]
+      },
+      {
+        "path": "admin/loveadminPost.php",
+        "lines": 36,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [
+          "sql"
+        ],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          21,
+          23
+        ],
+        "error_paths": [
+          10
+        ]
+      },
+      {
+        "path": "admin/musicAddPost.php",
+        "lines": 42,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          5,
+          13,
+          14,
+          15,
+          20,
+          21,
+          22,
+          23,
+          24,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          38
+        ],
+        "error_paths": [
+          6,
+          10,
+          15,
+          28
+        ]
+      },
+      {
+        "path": "admin/musicUpdaPost.php",
+        "lines": 43,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          5,
+          13,
+          14,
+          15,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          39
+        ],
+        "error_paths": [
+          6,
+          10,
+          15,
+          29
+        ]
+      },
+      {
+        "path": "admin/timelineAddPost.php",
+        "lines": 41,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          5,
+          11,
+          12,
+          13,
+          18,
+          19,
+          20,
+          21,
+          22,
+          31,
+          32,
+          33,
+          34,
+          36,
+          37
+        ],
+        "error_paths": [
+          6,
+          9,
+          13,
+          25
+        ]
+      },
+      {
+        "path": "admin/timelineUpdaPost.php",
+        "lines": 42,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          5,
+          11,
+          12,
+          13,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          32,
+          33,
+          34,
+          35,
+          37,
+          38
+        ],
+        "error_paths": [
+          6,
+          9,
+          13,
+          26
+        ]
+      },
+      {
+        "path": "admin/userPost.php",
+        "lines": 81,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          2,
+          7,
+          8,
+          12,
+          14,
+          15,
+          19,
+          20,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          34,
+          41,
+          42,
+          44,
+          46,
+          48,
+          49,
+          51,
+          54,
+          64,
+          65
+        ],
+        "error_paths": [
+          9,
+          17,
+          23
+        ]
+      },
+      {
+        "path": "services/access-beacon.php",
+        "lines": 32,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          13,
+          18,
+          24,
+          28,
+          29,
+          32
+        ],
+        "error_paths": [
+          13,
+          14,
+          18,
+          20,
+          32
+        ]
+      },
+      {
+        "path": "services/avatar-generate.php",
+        "lines": 125,
+        "priority_areas": [
+          "data_validation",
+          "input_processing"
+        ],
+        "risk_keywords": [
+          "hash"
+        ],
+        "functions": [],
+        "api_endpoints": [],
+        "validation_logic": [
+          11,
+          12,
+          79,
+          101,
+          108,
+          113,
+          114,
+          115,
+          116
+        ],
+        "error_paths": []
+      },
+      {
+        "path": "services/avatar-proxy.php",
+        "lines": 237,
+        "priority_areas": [
+          "data_validation",
+          "input_processing"
+        ],
+        "risk_keywords": [
+          "hash"
+        ],
+        "functions": [
+          "serveQQAvatar",
+          "serveGravatarAvatar",
+          "serveInitialsAvatar",
+          "serveCachedImage",
+          "serveDefaultAvatar"
+        ],
+        "api_endpoints": [],
+        "validation_logic": [
+          24,
+          25,
+          26,
+          27,
+          52,
+          150,
+          169,
+          174,
+          179,
+          180,
+          181,
+          182
+        ],
+        "error_paths": []
+      },
+      {
+        "path": "services/chat-data.php",
+        "lines": 193,
+        "priority_areas": [
+          "data_validation",
+          "input_processing"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          11,
+          33,
+          45,
+          58,
+          61
+        ],
+        "error_paths": [
+          28
+        ]
+      },
+      {
+        "path": "services/info-service.php",
+        "lines": 175,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          10,
+          17,
+          22,
+          50,
+          56,
+          62,
+          68,
+          74,
+          80,
+          86,
+          121,
+          129,
+          130,
+          131,
+          132
+        ],
+        "error_paths": [
+          22,
+          28
+        ]
+      },
+      {
+        "path": "services/interaction.php",
+        "lines": 114,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          9,
+          17,
+          23,
+          27,
+          42,
+          43,
+          46,
+          61,
+          68,
+          69,
+          75,
+          76,
+          81,
+          88,
+          89,
+          96,
+          97,
+          102,
+          106,
+          107,
+          112
+        ],
+        "error_paths": [
+          17,
+          18,
+          27,
+          29,
+          39,
+          46,
+          48,
+          61,
+          63
+        ]
+      },
+      {
+        "path": "services/map-api.php",
+        "lines": 74,
+        "priority_areas": [
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          10,
+          15,
+          18
+        ],
+        "error_paths": [
+          18,
+          24
+        ]
+      },
+      {
+        "path": "services/message-list.php",
+        "lines": 92,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          11,
+          20,
+          26,
+          29,
+          30,
+          44,
+          45,
+          49,
+          52,
+          53,
+          68,
+          77,
+          78,
+          88
+        ],
+        "error_paths": [
+          20,
+          21,
+          41
+        ]
+      },
+      {
+        "path": "services/message.php",
+        "lines": 164,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "error_handling",
+          "business_logic"
+        ],
+        "risk_keywords": [
+          "xss",
+          "token",
+          "origin",
+          "csrf"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          5,
+          11,
+          16,
+          20,
+          25,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          59,
+          61,
+          62,
+          63,
+          64,
+          65,
+          76,
+          90,
+          114,
+          115,
+          119,
+          121,
+          122,
+          123,
+          124,
+          128,
+          136,
+          138,
+          148,
+          150,
+          152,
+          160
+        ],
+        "error_paths": [
+          20,
+          21,
+          25,
+          27,
+          38,
+          67,
+          99,
+          105,
+          109,
+          144
+        ]
+      },
+      {
+        "path": "services/moments.php",
+        "lines": 84,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          10,
+          21,
+          27,
+          37
+        ],
+        "error_paths": [
+          15
+        ]
+      },
+      {
+        "path": "services/music-player-data.php",
+        "lines": 82,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "business_logic"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          14,
+          23
+        ],
+        "error_paths": []
+      },
+      {
+        "path": "services/photo-list.php",
+        "lines": 138,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "sql",
+          "password"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          16,
+          26,
+          27,
+          53,
+          56,
+          68,
+          73,
+          86,
+          96,
+          97,
+          98,
+          107,
+          131
+        ],
+        "error_paths": [
+          20,
+          38
+        ]
+      },
+      {
+        "path": "services/random_album.php",
+        "lines": 46,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          9,
+          16,
+          28,
+          29,
+          42
+        ],
+        "error_paths": [
+          16,
+          25
+        ]
+      },
+      {
+        "path": "services/random_article.php",
+        "lines": 45,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          9,
+          16,
+          28,
+          29,
+          36,
+          41
+        ],
+        "error_paths": [
+          16,
+          25
+        ]
+      },
+      {
+        "path": "services/random_quote.php",
+        "lines": 75,
+        "priority_areas": [
+          "permission_auth",
+          "input_processing"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          10,
+          18,
+          23,
+          28,
+          33,
+          38,
+          43,
+          48,
+          53,
+          58,
+          63
+        ],
+        "error_paths": []
+      },
+      {
+        "path": "services/timeline.php",
+        "lines": 125,
+        "priority_areas": [
+          "data_validation",
+          "permission_auth",
+          "input_processing",
+          "error_handling"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          9,
+          31,
+          33,
+          71,
+          76
+        ],
+        "error_paths": [
+          27,
+          33,
+          39
+        ]
+      },
+      {
+        "path": "services/visitor-stats.php",
+        "lines": 164,
+        "priority_areas": [
+          "data_validation",
+          "input_processing",
+          "error_handling",
+          "business_logic"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [
+          "getClientIP"
+        ],
+        "api_endpoints": [
+          "json_response",
+          "json_encode"
+        ],
+        "validation_logic": [
+          10,
+          20,
+          28,
+          42,
+          48,
+          76,
+          77,
+          82,
+          90,
+          91,
+          98,
+          99,
+          103,
+          127,
+          128,
+          133,
+          134,
+          139,
+          144,
+          145
+        ],
+        "error_paths": [
+          36,
+          66
+        ]
+      },
+      {
+        "path": "services/weather.php",
+        "lines": 93,
+        "priority_areas": [
+          "data_validation",
+          "input_processing"
+        ],
+        "risk_keywords": [
+          "origin"
+        ],
+        "functions": [],
+        "api_endpoints": [
+          "json_response"
+        ],
+        "validation_logic": [
+          10,
+          25,
+          26,
+          27
+        ],
+        "error_paths": [
+          36
+        ]
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "file": "admin/leavingPost.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "auth",
+          "description": "Test authentication/authorization flows, CORS handling"
+        },
+        {
+          "type": "business_logic",
+          "description": "Test CRUD operations and data integrity"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/access-beacon.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "auth",
+          "description": "Test authentication/authorization flows, CORS handling"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/chat-data.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/info-service.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/interaction.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/map-api.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/message-list.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/message.php",
+      "risk_level": "high",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "auth",
+          "description": "Test authentication/authorization flows, CORS handling"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "business_logic",
+          "description": "Test CRUD operations and data integrity"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/moments.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/music-player-data.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "business_logic",
+          "description": "Test CRUD operations and data integrity"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/photo-list.php",
+      "risk_level": "high",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "auth",
+          "description": "Test authentication/authorization flows, CORS handling"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/random_album.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/random_article.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/random_quote.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "auth",
+          "description": "Test authentication/authorization flows, CORS handling"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/timeline.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "auth",
+          "description": "Test authentication/authorization flows, CORS handling"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/visitor-stats.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "error_handling",
+          "description": "Test error responses and edge cases"
+        },
+        {
+          "type": "business_logic",
+          "description": "Test CRUD operations and data integrity"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    },
+    {
+      "file": "services/weather.php",
+      "risk_level": "medium",
+      "tests_needed": [
+        {
+          "type": "validation",
+          "description": "Test input validation: empty values, max length, special characters"
+        },
+        {
+          "type": "input_processing",
+          "description": "Test parameter parsing and data transformation"
+        }
+      ]
+    }
+  ]
+}
