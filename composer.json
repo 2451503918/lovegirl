@@ -1,0 +1,21 @@
+{
+    "name": "likegirl/test-gap-analysis",
+    "description": "Regression safety-net tests for Like-Girl / LG-NewUi core services and utility functions.",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LG\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
