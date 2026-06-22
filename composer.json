@@ -1,0 +1,21 @@
+{
+    "name": "like-girl/lg-newui",
+    "description": "Like Girl 5.2.1 - Personal Blog System",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "classmap": [
+            "admin/",
+            "services/"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:verbose": "phpunit --verbose"
+    }
+}
