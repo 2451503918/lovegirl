@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/11.0/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         cacheDirectory=".phpunit/cache"
+         colors="true"
+         failOnRisky="false"
+         failOnWarning="false">
+    <testsuites>
+        <testsuite name="All Tests">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+    <coverage>
+        <include>
+            <directory suffix=".php">admin</directory>
+            <directory suffix=".php">services</directory>
+        </include>
+        <exclude>
+            <directory>admin/assets</directory>
+            <directory>admin/editormd</directory>
+            <file>admin/Config_DB.php</file>
+        </exclude>
+    </coverage>
+    <php>
+        <ini name="session.auto_start" value="0"/>
+    </php>
+</phpunit>
