@@ -1,0 +1,1 @@
+{"version":1,"defects":{"FunctionTest::testCheckQQValid":4,"FunctionTest::testTimeTran":3},"times":{"FunctionTest::testCheckQQValid":0.001,"FunctionTest::testCheckQQInvalid":0,"FunctionTest::testEscapeXSS":0,"FunctionTest::testReplaceSpecialChar":0,"FunctionTest::testTimeTran":0}}
