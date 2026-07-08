@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/10.0/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         colors="true"
+         cacheDirectory=".phpunit.cache"
+         executionOrder="depends,defects"
+         failOnRisky="true"
+         failOnWarning="true">
+    <testsuites>
+        <testsuite name="Security">
+            <directory suffix="Test.php">tests/security</directory>
+        </testsuite>
+        <testsuite name="API">
+            <directory suffix="Test.php">tests/api</directory>
+        </testsuite>
+        <testsuite name="Services">
+            <directory suffix="Test.php">tests/services</directory>
+        </testsuite>
+        <testsuite name="Functions">
+            <directory suffix="Test.php">tests/functions</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory suffix=".php">admin</directory>
+            <directory suffix=".php">services</directory>
+        </include>
+        <exclude>
+            <directory suffix=".php">admin/uploads</directory>
+        </exclude>
+    </source>
+</phpunit>
