@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/9.5/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         executionOrder="depends,defects"
+         forceCoversAnnotation="false"
+         beStrictAboutCoversAnnotation="true"
+         beStrictAboutOutputDuringTests="true"
+         beStrictAboutTodoAnnotation="true"
+         verbose="true"
+         colors="true"
+         stopOnFailure="false"
+         failOnRisky="true"
+         failOnWarning="true">
+    <testsuites>
+        <testsuite name="Services API Tests">
+            <directory suffix="Test.php">tests/services</directory>
+        </testsuite>
+        <testsuite name="Security Tests">
+            <directory suffix="Test.php">tests/security</directory>
+        </testsuite>
+    </testsuites>
+
+    <coverage processUncoveredFiles="true">
+        <include>
+            <directory suffix=".php">services</directory>
+            <directory suffix=".php">admin</directory>
+        </include>
+        <exclude>
+            <directory suffix=".php">admin/uploads</directory>
+            <file>admin/connectDie.php</file>
+        </exclude>
+    </coverage>
+
+    <php>
+        <const name="PHPUNIT_TESTING" value="true"/>
+        <env name="DB_HOST" value="localhost"/>
+        <env name="DB_NAME" value="test_love_db"/>
+        <env name="DB_USER" value="root"/>
+        <env name="DB_PASS" value=""/>
+    </php>
+</phpunit>

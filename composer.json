@@ -1,0 +1,32 @@
+{
+    "name": "lg-newui/love-system",
+    "description": "LG-NewUi情侣网站系统",
+    "type": "project",
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "ext-gd": "*",
+        "ext-mysqli": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "LGNewUi\\Services\\": "services/",
+            "LGNewUi\\Admin\\": "admin/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LGNewUi\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:coverage": "phpunit --coverage-html coverage"
+    },
+    "config": {
+        "platform-check": false
+    }
+}
