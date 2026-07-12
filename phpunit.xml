@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/9.5/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         colors="true"
+         verbose="true"
+         stopOnFailure="false"
+         failOnWarning="true"
+         failOnRisky="true">
+    
+    <testsuites>
+        <testsuite name="Security Tests">
+            <file>tests/SecurityFunctionsTest.php</file>
+        </testsuite>
+        
+        <testsuite name="Login System Tests">
+            <file>tests/LoginSystemTest.php</file>
+        </testsuite>
+        
+        <testsuite name="IP Management Tests">
+            <file>tests/IPManagementTest.php</file>
+        </testsuite>
+        
+        <testsuite name="Message System Tests">
+            <file>tests/MessageSystemTest.php</file>
+        </testsuite>
+        
+        <testsuite name="Data Validation Tests">
+            <file>tests/DataValidationTest.php</file>
+        </testsuite>
+        
+        <testsuite name="All Tests">
+            <directory suffix="Test.php">tests</directory>
+        </testsuite>
+    </testsuites>
+    
+    <coverage processUncoveredFiles="true">
+        <include>
+            <directory suffix=".php">admin</directory>
+            <directory suffix=".php">services</directory>
+            <file>admin/Function.php</file>
+        </include>
+        
+        <exclude>
+            <directory suffix=".php">admin/assets</directory>
+            <directory suffix=".php">assets</directory>
+            <directory suffix=".php">Style</directory>
+            <directory suffix=".php">vendor</directory>
+        </exclude>
+        
+        <report>
+            <html outputDirectory="coverage/html"/>
+            <text outputFile="coverage.txt"/>
+        </report>
+    </coverage>
+    
+    <php>
+        <const name="TEST_ENVIRONMENT" value="true"/>
+        <const name="PHPUNIT_RUNNING" value="true"/>
+    </php>
+    
+    <logging>
+        <testdoxHtml outputFile="testdox.html"/>
+        <testdoxText outputFile="testdox.txt"/>
+    </logging>
+</phpunit>

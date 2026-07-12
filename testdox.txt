@@ -1,0 +1,63 @@
+Security Functions
+ [x] Generate c s r f token
+ [x] Verify c s r f token valid
+ [x] Verify c s r f token invalid
+ [x] Verify c s r f token empty session
+ [x] Escape x s s
+ [x] Replace special char
+ [x] Check q q
+ [x] Time tran
+ [x] I p validation
+ [x] Get i p city local
+ [x] Get i p city invalid
+
+Login System
+ [x] Brute force lockout
+ [x] Session management
+ [x] Password hash verification
+ [x] Credential validation
+ [x] Security code validation
+ [x] Login attempt counter
+ [x] Lockout time calculation
+ [x] Session c s r f integration
+ [x] Concurrent login protection
+
+IPManagement
+ [x] I p validation standard
+ [x] I p validation invalid
+ [x] I pv 6 validation
+ [x] I p ban data validation
+ [x] I p ban deletion c s r f
+ [x] I p geolocation local
+ [x] I p geolocation invalid
+ [x] I p ban record format
+ [x] Session authentication unauthorized
+ [x] Session authentication authorized
+ [x] I p batch validation
+
+Message System
+ [x] Message content validation empty
+ [x] Message content validation length
+ [x] Nickname validation
+ [x] Message x s s protection
+ [x] Spam protection time interval
+ [x] User agent device detection
+ [x] User agent browser detection
+ [x] Geetest parameters validation
+ [x] Message reply parent id
+ [x] Message i p geolocation integration
+ [x] Request method validation
+
+Data Validation
+ [x] Integer validation boundary
+ [x] String length boundary
+ [x] Q q number validation
+ [x] Time format validation
+ [x] Username format validation
+ [x] U r l validation
+ [x] J s o n validation
+ [x] Security code boundary
+ [x] Article content validation
+ [x] Image u r l validation
+ [x] Database field value validation
+
