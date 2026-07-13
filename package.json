@@ -1,5 +1,13 @@
 {
-  "dependencies": {
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
     "playwright": "^1.60.0"
+  },
+  "scripts": {
+    "test": "npx playwright test",
+    "test:unit": "npx playwright test tests/unit/",
+    "test:api": "npx playwright test tests/api/",
+    "test:security": "npx playwright test tests/security/",
+    "test:report": "npx playwright test --reporter=html"
   }
 }
