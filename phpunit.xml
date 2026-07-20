@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="tests/bootstrap.php"
+         colors="true"
+         verbose="true"
+         stopOnError="false"
+         stopOnFailure="false"
+         processIsolation="true">
+    <testsuites>
+        <testsuite name="All Tests">
+            <directory>tests/</directory>
+        </testsuite>
+    </testsuites>
+    <filter>
+        <whitelist>
+            <directory>admin/</directory>
+            <directory>services/</directory>
+            <exclude>
+                <directory>admin/assets/</directory>
+                <directory>admin/editormd/</directory>
+            </exclude>
+        </whitelist>
+    </filter>
+    <logging>
+        <log type="coverage-text" target="php://stdout" showUncoveredFiles="true"/>
+        <log type="coverage-html" target="tests/coverage"/>
+    </logging>
+</phpunit>
